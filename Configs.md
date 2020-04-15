@@ -1,5 +1,5 @@
 # language-code
-Default en-US.yml and is used for getting/translating messages to show to the player. All messages are parsed by [TabuuCore's componentBuilder](https://github.com/Tabuu/TabuuCore/wiki/ComponentBuilder).
+Default en-US.yml and is used for getting/translating messages to show to the player. All messages are parsed by [TabuuCore's ComponentBuilder](https://github.com/Tabuu/TabuuCore/wiki/ComponentBuilder).
 
 Default en-US.yml:
 ```YAML
